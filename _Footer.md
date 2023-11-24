@@ -1,0 +1,1 @@
+https://www.figma.com/file/U5EODs3v7iX1DuzowOKz3N/Untitled?type=design&node-id=0-1&mode=design&t=2ofq9o2pNHs4OXCX-0 - прототипы
